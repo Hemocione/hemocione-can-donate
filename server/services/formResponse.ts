@@ -48,8 +48,6 @@ export async function createFormResponse(
 
     await formResponse.save();
 
-    console.log("✅ Form response saved:", formResponse.toObject());
-
     return formResponse.toObject();
   } catch (error) {
     console.error("❌ Error saving form response:", error);
